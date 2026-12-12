@@ -2,7 +2,7 @@
   "calendar": {
     "name": "VCT Matches",
     "file": "vct_OnGoing.ics",
-    "matches": 0
+    "matches": 31
   },
   "events": [
     {
@@ -33,7 +33,7 @@
     {
       "name": "VCT 2027: Pacific Kickoff",
       "region": "PAC",
-      "matches": 0
+      "matches": 31
     },
     {
       "name": "VCT 2027: China Kickoff",
@@ -52,7 +52,7 @@
       "code": "PAC",
       "name": "太平洋",
       "file": "feeds/region/PAC.ics",
-      "matches": 0
+      "matches": 31
     },
     {
       "code": "EMEA",
@@ -509,7 +509,128 @@
       "matches": 0
     }
   ],
-  "upcoming": [],
+  "upcoming": [
+    {
+      "start_utc": "2027-01-11T10:00:00Z",
+      "region": "PAC",
+      "team1": "TBD",
+      "team2": "TBD",
+      "best_of": 3,
+      "event_name": "VCT 2027: Pacific Kickoff",
+      "status": "Upcoming",
+      "url": "https://www.vlr.gg/800951/tbd-vct-2027-pacific-kickoff-ur1-a"
+    },
+    {
+      "start_utc": "2027-01-11T13:00:00Z",
+      "region": "PAC",
+      "team1": "TBD",
+      "team2": "TBD",
+      "best_of": 3,
+      "event_name": "VCT 2027: Pacific Kickoff",
+      "status": "Upcoming",
+      "url": "https://www.vlr.gg/800952/tbd-vct-2027-pacific-kickoff-ur1-a"
+    },
+    {
+      "start_utc": "2027-01-12T10:00:00Z",
+      "region": "PAC",
+      "team1": "TBD",
+      "team2": "TBD",
+      "best_of": 3,
+      "event_name": "VCT 2027: Pacific Kickoff",
+      "status": "Upcoming",
+      "url": "https://www.vlr.gg/800953/tbd-vct-2027-pacific-kickoff-ur1-a"
+    },
+    {
+      "start_utc": "2027-01-12T13:00:00Z",
+      "region": "PAC",
+      "team1": "TBD",
+      "team2": "TBD",
+      "best_of": 3,
+      "event_name": "VCT 2027: Pacific Kickoff",
+      "status": "Upcoming",
+      "url": "https://www.vlr.gg/800954/tbd-vct-2027-pacific-kickoff-ur1-a"
+    },
+    {
+      "start_utc": "2027-01-13T10:00:00Z",
+      "region": "PAC",
+      "team1": "TBD",
+      "team2": "TBD",
+      "best_of": 3,
+      "event_name": "VCT 2027: Pacific Kickoff",
+      "status": "Upcoming",
+      "url": "https://www.vlr.gg/800955/tbd-vct-2027-pacific-kickoff-ur2-a"
+    },
+    {
+      "start_utc": "2027-01-13T13:00:00Z",
+      "region": "PAC",
+      "team1": "TBD",
+      "team2": "TBD",
+      "best_of": 3,
+      "event_name": "VCT 2027: Pacific Kickoff",
+      "status": "Upcoming",
+      "url": "https://www.vlr.gg/800956/tbd-vct-2027-pacific-kickoff-ur2-a"
+    },
+    {
+      "start_utc": "2027-01-14T10:00:00Z",
+      "region": "PAC",
+      "team1": "TBD",
+      "team2": "TBD",
+      "best_of": 3,
+      "event_name": "VCT 2027: Pacific Kickoff",
+      "status": "Upcoming",
+      "url": "https://www.vlr.gg/800957/tbd-vct-2027-pacific-kickoff-ur2-a"
+    },
+    {
+      "start_utc": "2027-01-14T13:00:00Z",
+      "region": "PAC",
+      "team1": "TBD",
+      "team2": "TBD",
+      "best_of": 3,
+      "event_name": "VCT 2027: Pacific Kickoff",
+      "status": "Upcoming",
+      "url": "https://www.vlr.gg/800958/tbd-vct-2027-pacific-kickoff-ur2-a"
+    },
+    {
+      "start_utc": "2027-01-15T10:00:00Z",
+      "region": "PAC",
+      "team1": "TBD",
+      "team2": "TBD",
+      "best_of": 3,
+      "event_name": "VCT 2027: Pacific Kickoff",
+      "status": "Upcoming",
+      "url": "https://www.vlr.gg/800963/tbd-vct-2027-pacific-kickoff-mr1-a"
+    },
+    {
+      "start_utc": "2027-01-15T13:00:00Z",
+      "region": "PAC",
+      "team1": "TBD",
+      "team2": "TBD",
+      "best_of": 3,
+      "event_name": "VCT 2027: Pacific Kickoff",
+      "status": "Upcoming",
+      "url": "https://www.vlr.gg/800964/tbd-vct-2027-pacific-kickoff-mr1-a"
+    },
+    {
+      "start_utc": "2027-01-16T10:00:00Z",
+      "region": "PAC",
+      "team1": "TBD",
+      "team2": "TBD",
+      "best_of": 3,
+      "event_name": "VCT 2027: Pacific Kickoff",
+      "status": "Upcoming",
+      "url": "https://www.vlr.gg/800965/tbd-vct-2027-pacific-kickoff-mr1-a"
+    },
+    {
+      "start_utc": "2027-01-16T13:00:00Z",
+      "region": "PAC",
+      "team1": "TBD",
+      "team2": "TBD",
+      "best_of": 3,
+      "event_name": "VCT 2027: Pacific Kickoff",
+      "status": "Upcoming",
+      "url": "https://www.vlr.gg/800966/tbd-vct-2027-pacific-kickoff-mr1-a"
+    }
+  ],
   "archives": [
     {
       "year": "2026",
