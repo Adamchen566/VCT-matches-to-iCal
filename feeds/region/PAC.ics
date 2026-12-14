@@ -7,140 +7,145 @@ X-WR-CALNAME:VCT PAC
 X-PUBLISHED-TTL:PT24H
 X-WR-TIMEZONE:Australia/Sydney
 BEGIN:VEVENT
-SUMMARY:[PAC] TBD vs TBD (Bo3)
+SUMMARY:[PAC] QT DIG∞ vs Gen.G (Bo3)
 DTSTART:20270111T100000Z
 DTEND:20270111T120000Z
-DTSTAMP:20261212T183817Z
+DTSTAMP:20261214T194505Z
 UID:vlr-800951@vct-calendar
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:VCT 2027: Pacific Kickoff,PAC
 DESCRIPTION:VCT 2027: Pacific Kickoff\n状态：Upcoming\n阶段：Uppe
  r Round 1 Main Event\n赛制：Bo3\n比分：TBD\nVLR：https://www.vl
- r.gg/800951/tbd-vct-2027-pacific-kickoff-ur1-a
-LAST-MODIFIED:20261212T183817Z
+ r.gg/800951/qt-dig-vs-gen-g-vct-2027-pacific-kickoff-ur1
+LAST-MODIFIED:20261214T194505Z
 LOCATION:VCT PAC
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-URL:https://www.vlr.gg/800951/tbd-vct-2027-pacific-kickoff-ur1-a
+URL:https://www.vlr.gg/800951/qt-dig-vs-gen-g-vct-2027-pacific-kickoff-ur1
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[PAC] TBD vs TBD (Bo3)
+SUMMARY:[PAC] ZETA DIVISION vs Crazy Raccoon (Bo3)
 DTSTART:20270111T130000Z
 DTEND:20270111T150000Z
-DTSTAMP:20261212T183817Z
+DTSTAMP:20261214T194505Z
 UID:vlr-800952@vct-calendar
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:VCT 2027: Pacific Kickoff,PAC
 DESCRIPTION:VCT 2027: Pacific Kickoff\n状态：Upcoming\n阶段：Uppe
  r Round 1 Main Event\n赛制：Bo3\n比分：TBD\nVLR：https://www.vl
- r.gg/800952/tbd-vct-2027-pacific-kickoff-ur1-a
-LAST-MODIFIED:20261212T183817Z
+ r.gg/800952/zeta-division-vs-crazy-raccoon-vct-2027-pacific-kickoff-ur1
+LAST-MODIFIED:20261214T194505Z
 LOCATION:VCT PAC
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-URL:https://www.vlr.gg/800952/tbd-vct-2027-pacific-kickoff-ur1-a
+URL:https://www.vlr.gg/800952/zeta-division-vs-crazy-raccoon-vct-2027-paci
+ fic-kickoff-ur1
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[PAC] TBD vs TBD (Bo3)
+SUMMARY:[PAC] Rex Regum Qeon vs GAM Esports (Bo3)
 DTSTART:20270112T100000Z
 DTEND:20270112T120000Z
-DTSTAMP:20261212T183817Z
+DTSTAMP:20261214T194505Z
 UID:vlr-800953@vct-calendar
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:VCT 2027: Pacific Kickoff,PAC
 DESCRIPTION:VCT 2027: Pacific Kickoff\n状态：Upcoming\n阶段：Uppe
  r Round 1 Main Event\n赛制：Bo3\n比分：TBD\nVLR：https://www.vl
- r.gg/800953/tbd-vct-2027-pacific-kickoff-ur1-a
-LAST-MODIFIED:20261212T183817Z
+ r.gg/800953/rex-regum-qeon-vs-gam-esports-vct-2027-pacific-kickoff-ur1
+LAST-MODIFIED:20261214T194505Z
 LOCATION:VCT PAC
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-URL:https://www.vlr.gg/800953/tbd-vct-2027-pacific-kickoff-ur1-a
+URL:https://www.vlr.gg/800953/rex-regum-qeon-vs-gam-esports-vct-2027-pacif
+ ic-kickoff-ur1
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[PAC] TBD vs TBD (Bo3)
+SUMMARY:[PAC] TBD vs Xipto Esports (Bo3)
 DTSTART:20270112T130000Z
 DTEND:20270112T150000Z
-DTSTAMP:20261212T183817Z
+DTSTAMP:20261214T194505Z
 UID:vlr-800954@vct-calendar
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:VCT 2027: Pacific Kickoff,PAC
 DESCRIPTION:VCT 2027: Pacific Kickoff\n状态：Upcoming\n阶段：Uppe
  r Round 1 Main Event\n赛制：Bo3\n比分：TBD\nVLR：https://www.vl
- r.gg/800954/tbd-vct-2027-pacific-kickoff-ur1-a
-LAST-MODIFIED:20261212T183817Z
+ r.gg/800954/xipto-esports-vs-tbd-vct-2027-pacific-kickoff-ur1
+LAST-MODIFIED:20261214T194505Z
 LOCATION:VCT PAC
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-URL:https://www.vlr.gg/800954/tbd-vct-2027-pacific-kickoff-ur1-a
+URL:https://www.vlr.gg/800954/xipto-esports-vs-tbd-vct-2027-pacific-kickof
+ f-ur1
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[PAC] TBD vs TBD (Bo3)
+SUMMARY:[PAC] T1 vs TBD (Bo3)
 DTSTART:20270113T100000Z
 DTEND:20270113T120000Z
-DTSTAMP:20261212T183817Z
+DTSTAMP:20261214T194505Z
 UID:vlr-800955@vct-calendar
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:VCT 2027: Pacific Kickoff,PAC
 DESCRIPTION:VCT 2027: Pacific Kickoff\n状态：Upcoming\n阶段：Uppe
  r Round 2 Main Event\n赛制：Bo3\n比分：TBD\nVLR：https://www.vl
- r.gg/800955/tbd-vct-2027-pacific-kickoff-ur2-a
-LAST-MODIFIED:20261212T183817Z
+ r.gg/800955/t1-vs-tbd-vct-2027-pacific-kickoff-ur2
+LAST-MODIFIED:20261214T194505Z
 LOCATION:VCT PAC
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-URL:https://www.vlr.gg/800955/tbd-vct-2027-pacific-kickoff-ur2-a
+URL:https://www.vlr.gg/800955/t1-vs-tbd-vct-2027-pacific-kickoff-ur2
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[PAC] TBD vs TBD (Bo3)
+SUMMARY:[PAC] VARREL vs TBD (Bo3)
 DTSTART:20270113T130000Z
 DTEND:20270113T150000Z
-DTSTAMP:20261212T183817Z
+DTSTAMP:20261214T194505Z
 UID:vlr-800956@vct-calendar
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:VCT 2027: Pacific Kickoff,PAC
 DESCRIPTION:VCT 2027: Pacific Kickoff\n状态：Upcoming\n阶段：Uppe
  r Round 2 Main Event\n赛制：Bo3\n比分：TBD\nVLR：https://www.vl
- r.gg/800956/tbd-vct-2027-pacific-kickoff-ur2-a
-LAST-MODIFIED:20261212T183817Z
+ r.gg/800956/varrel-vs-tbd-vct-2027-pacific-kickoff-ur2
+LAST-MODIFIED:20261214T194505Z
 LOCATION:VCT PAC
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-URL:https://www.vlr.gg/800956/tbd-vct-2027-pacific-kickoff-ur2-a
+URL:https://www.vlr.gg/800956/varrel-vs-tbd-vct-2027-pacific-kickoff-ur2
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[PAC] TBD vs TBD (Bo3)
+SUMMARY:[PAC] Paper Rex vs TBD (Bo3)
 DTSTART:20270114T100000Z
 DTEND:20270114T120000Z
-DTSTAMP:20261212T183817Z
+DTSTAMP:20261214T194505Z
 UID:vlr-800957@vct-calendar
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:VCT 2027: Pacific Kickoff,PAC
 DESCRIPTION:VCT 2027: Pacific Kickoff\n状态：Upcoming\n阶段：Uppe
  r Round 2 Main Event\n赛制：Bo3\n比分：TBD\nVLR：https://www.vl
- r.gg/800957/tbd-vct-2027-pacific-kickoff-ur2-a
-LAST-MODIFIED:20261212T183817Z
+ r.gg/800957/paper-rex-vs-tbd-vct-2027-pacific-kickoff-ur2
+LAST-MODIFIED:20261214T194505Z
 LOCATION:VCT PAC
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-URL:https://www.vlr.gg/800957/tbd-vct-2027-pacific-kickoff-ur2-a
+URL:https://www.vlr.gg/800957/paper-rex-vs-tbd-vct-2027-pacific-kickoff-ur
+ 2
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[PAC] TBD vs TBD (Bo3)
+SUMMARY:[PAC] FULL SENSE vs TBD (Bo3)
 DTSTART:20270114T130000Z
 DTEND:20270114T150000Z
-DTSTAMP:20261212T183817Z
+DTSTAMP:20261214T194505Z
 UID:vlr-800958@vct-calendar
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:VCT 2027: Pacific Kickoff,PAC
 DESCRIPTION:VCT 2027: Pacific Kickoff\n状态：Upcoming\n阶段：Uppe
  r Round 2 Main Event\n赛制：Bo3\n比分：TBD\nVLR：https://www.vl
- r.gg/800958/tbd-vct-2027-pacific-kickoff-ur2-a
-LAST-MODIFIED:20261212T183817Z
+ r.gg/800958/full-sense-vs-tbd-vct-2027-pacific-kickoff-ur2
+LAST-MODIFIED:20261214T194505Z
 LOCATION:VCT PAC
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-URL:https://www.vlr.gg/800958/tbd-vct-2027-pacific-kickoff-ur2-a
+URL:https://www.vlr.gg/800958/full-sense-vs-tbd-vct-2027-pacific-kickoff-u
+ r2
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[PAC] TBD vs TBD (Bo3)

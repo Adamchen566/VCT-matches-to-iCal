@@ -2,7 +2,7 @@
   "calendar": {
     "name": "VCT Matches",
     "file": "vct_OnGoing.ics",
-    "matches": 31
+    "matches": 92
   },
   "events": [
     {
@@ -23,12 +23,12 @@
     {
       "name": "VCT 2027: EMEA Kickoff",
       "region": "EMEA",
-      "matches": 0
+      "matches": 30
     },
     {
       "name": "VCT 2027: Americas Kickoff",
       "region": "AMER",
-      "matches": 0
+      "matches": 31
     },
     {
       "name": "VCT 2027: Pacific Kickoff",
@@ -46,7 +46,7 @@
       "code": "AMER",
       "name": "美洲",
       "file": "feeds/region/AMER.ics",
-      "matches": 0
+      "matches": 31
     },
     {
       "code": "PAC",
@@ -58,7 +58,7 @@
       "code": "EMEA",
       "name": "欧洲、中东和非洲",
       "file": "feeds/region/EMEA.ics",
-      "matches": 0
+      "matches": 30
     },
     {
       "code": "CN",
@@ -79,14 +79,14 @@
       "name": "100 Thieves",
       "region": "AMER",
       "file": "feeds/team/100-thieves.ics",
-      "matches": 0
+      "matches": 1
     },
     {
       "slug": "2game-esports",
       "name": "2Game Esports",
       "region": "AMER",
       "file": "feeds/team/2game-esports.ics",
-      "matches": 0
+      "matches": 1
     },
     {
       "slug": "a-team",
@@ -103,11 +103,18 @@
       "matches": 0
     },
     {
+      "slug": "barca-esports",
+      "name": "Barça eSports",
+      "region": "EMEA",
+      "file": "feeds/team/barca-esports.ics",
+      "matches": 1
+    },
+    {
       "slug": "bbl-esports",
       "name": "BBL Esports",
       "region": "EMEA",
       "file": "feeds/team/bbl-esports.ics",
-      "matches": 0
+      "matches": 1
     },
     {
       "slug": "bestia",
@@ -129,6 +136,13 @@
       "region": "AMER",
       "file": "feeds/team/cloud9.ics",
       "matches": 0
+    },
+    {
+      "slug": "crazy-raccoon",
+      "name": "Crazy Raccoon",
+      "region": "PAC",
+      "file": "feeds/team/crazy-raccoon.ics",
+      "matches": 1
     },
     {
       "slug": "detonation-focusme",
@@ -205,14 +219,14 @@
       "name": "FNATIC",
       "region": "EMEA",
       "file": "feeds/team/fnatic.ics",
-      "matches": 0
+      "matches": 1
     },
     {
       "slug": "full-sense",
       "name": "FULL SENSE",
       "region": "PAC",
       "file": "feeds/team/full-sense.ics",
-      "matches": 0
+      "matches": 1
     },
     {
       "slug": "funplus-phoenix",
@@ -233,28 +247,42 @@
       "name": "FUT Esports",
       "region": "EMEA",
       "file": "feeds/team/fut-esports.ics",
-      "matches": 0
+      "matches": 1
     },
     {
       "slug": "g2-esports",
       "name": "G2 Esports",
       "region": "AMER",
       "file": "feeds/team/g2-esports.ics",
-      "matches": 0
+      "matches": 1
+    },
+    {
+      "slug": "galatasaray-esports",
+      "name": "Galatasaray Esports",
+      "region": "EMEA",
+      "file": "feeds/team/galatasaray-esports.ics",
+      "matches": 1
+    },
+    {
+      "slug": "gam-esports",
+      "name": "GAM Esports",
+      "region": "PAC",
+      "file": "feeds/team/gam-esports.ics",
+      "matches": 1
     },
     {
       "slug": "gen-g",
       "name": "Gen.G",
       "region": "PAC",
       "file": "feeds/team/gen-g.ics",
-      "matches": 0
+      "matches": 1
     },
     {
       "slug": "gentle-mates",
       "name": "Gentle Mates",
       "region": "EMEA",
       "file": "feeds/team/gentle-mates.ics",
-      "matches": 0
+      "matches": 1
     },
     {
       "slug": "giantx",
@@ -289,7 +317,7 @@
       "name": "Karmine Corp",
       "region": "EMEA",
       "file": "feeds/team/karmine-corp.ics",
-      "matches": 0
+      "matches": 1
     },
     {
       "slug": "keepbest-gaming",
@@ -310,21 +338,21 @@
       "name": "KRÜ Esports",
       "region": "AMER",
       "file": "feeds/team/kru-esports.ics",
-      "matches": 0
+      "matches": 1
     },
     {
       "slug": "leviatan",
       "name": "LEVIATÁN",
       "region": "AMER",
       "file": "feeds/team/leviatan.ics",
-      "matches": 0
+      "matches": 1
     },
     {
       "slug": "loud",
       "name": "LOUD",
       "region": "AMER",
       "file": "feeds/team/loud.ics",
-      "matches": 0
+      "matches": 1
     },
     {
       "slug": "m80",
@@ -334,11 +362,25 @@
       "matches": 0
     },
     {
+      "slug": "mandatory",
+      "name": "Mandatory",
+      "region": "EMEA",
+      "file": "feeds/team/mandatory.ics",
+      "matches": 1
+    },
+    {
       "slug": "mibr",
       "name": "MIBR",
       "region": "AMER",
       "file": "feeds/team/mibr.ics",
-      "matches": 0
+      "matches": 1
+    },
+    {
+      "slug": "mix-my-miks",
+      "name": "Mix My Miks",
+      "region": "EMEA",
+      "file": "feeds/team/mix-my-miks.ics",
+      "matches": 1
     },
     {
       "slug": "natus-vincere",
@@ -366,7 +408,7 @@
       "name": "NRG",
       "region": "AMER",
       "file": "feeds/team/nrg.ics",
-      "matches": 0
+      "matches": 1
     },
     {
       "slug": "onside-gaming",
@@ -380,7 +422,7 @@
       "name": "Paper Rex",
       "region": "PAC",
       "file": "feeds/team/paper-rex.ics",
-      "matches": 0
+      "matches": 1
     },
     {
       "slug": "pcific-esports",
@@ -394,21 +436,21 @@
       "name": "QT DIG∞",
       "region": "PAC",
       "file": "feeds/team/qt-dig.ics",
-      "matches": 0
+      "matches": 1
     },
     {
       "slug": "rex-regum-qeon",
       "name": "Rex Regum Qeon",
       "region": "PAC",
       "file": "feeds/team/rex-regum-qeon.ics",
-      "matches": 0
+      "matches": 1
     },
     {
       "slug": "sentinels",
       "name": "Sentinels",
       "region": "AMER",
       "file": "feeds/team/sentinels.ics",
-      "matches": 0
+      "matches": 1
     },
     {
       "slug": "sharper-esports",
@@ -418,25 +460,32 @@
       "matches": 0
     },
     {
+      "slug": "shopify-rebellion-black",
+      "name": "Shopify Rebellion Black",
+      "region": "AMER",
+      "file": "feeds/team/shopify-rebellion-black.ics",
+      "matches": 1
+    },
+    {
       "slug": "t1",
       "name": "T1",
       "region": "PAC",
       "file": "feeds/team/t1.ics",
-      "matches": 0
+      "matches": 1
     },
     {
       "slug": "team-heretics",
       "name": "Team Heretics",
       "region": "EMEA",
       "file": "feeds/team/team-heretics.ics",
-      "matches": 0
+      "matches": 1
     },
     {
       "slug": "team-liquid",
       "name": "Team Liquid",
       "region": "EMEA",
       "file": "feeds/team/team-liquid.ics",
-      "matches": 0
+      "matches": 1
     },
     {
       "slug": "team-secret",
@@ -450,7 +499,7 @@
       "name": "Team Vitality",
       "region": "EMEA",
       "file": "feeds/team/team-vitality.ics",
-      "matches": 0
+      "matches": 1
     },
     {
       "slug": "titan-esports-club",
@@ -478,7 +527,7 @@
       "name": "VARREL",
       "region": "PAC",
       "file": "feeds/team/varrel.ics",
-      "matches": 0
+      "matches": 1
     },
     {
       "slug": "wolves-esports",
@@ -499,136 +548,136 @@
       "name": "Xipto Esports",
       "region": "PAC",
       "file": "feeds/team/xipto-esports.ics",
-      "matches": 0
+      "matches": 1
     },
     {
       "slug": "zeta-division",
       "name": "ZETA DIVISION",
       "region": "PAC",
       "file": "feeds/team/zeta-division.ics",
-      "matches": 0
+      "matches": 1
     }
   ],
   "upcoming": [
     {
       "start_utc": "2027-01-11T10:00:00Z",
       "region": "PAC",
-      "team1": "TBD",
-      "team2": "TBD",
+      "team1": "QT DIG∞",
+      "team2": "Gen.G",
       "best_of": 3,
       "event_name": "VCT 2027: Pacific Kickoff",
       "status": "Upcoming",
-      "url": "https://www.vlr.gg/800951/tbd-vct-2027-pacific-kickoff-ur1-a"
+      "url": "https://www.vlr.gg/800951/qt-dig-vs-gen-g-vct-2027-pacific-kickoff-ur1"
     },
     {
       "start_utc": "2027-01-11T13:00:00Z",
       "region": "PAC",
-      "team1": "TBD",
-      "team2": "TBD",
+      "team1": "ZETA DIVISION",
+      "team2": "Crazy Raccoon",
       "best_of": 3,
       "event_name": "VCT 2027: Pacific Kickoff",
       "status": "Upcoming",
-      "url": "https://www.vlr.gg/800952/tbd-vct-2027-pacific-kickoff-ur1-a"
+      "url": "https://www.vlr.gg/800952/zeta-division-vs-crazy-raccoon-vct-2027-pacific-kickoff-ur1"
     },
     {
       "start_utc": "2027-01-12T10:00:00Z",
       "region": "PAC",
-      "team1": "TBD",
-      "team2": "TBD",
+      "team1": "Rex Regum Qeon",
+      "team2": "GAM Esports",
       "best_of": 3,
       "event_name": "VCT 2027: Pacific Kickoff",
       "status": "Upcoming",
-      "url": "https://www.vlr.gg/800953/tbd-vct-2027-pacific-kickoff-ur1-a"
+      "url": "https://www.vlr.gg/800953/rex-regum-qeon-vs-gam-esports-vct-2027-pacific-kickoff-ur1"
     },
     {
       "start_utc": "2027-01-12T13:00:00Z",
       "region": "PAC",
       "team1": "TBD",
-      "team2": "TBD",
+      "team2": "Xipto Esports",
       "best_of": 3,
       "event_name": "VCT 2027: Pacific Kickoff",
       "status": "Upcoming",
-      "url": "https://www.vlr.gg/800954/tbd-vct-2027-pacific-kickoff-ur1-a"
+      "url": "https://www.vlr.gg/800954/xipto-esports-vs-tbd-vct-2027-pacific-kickoff-ur1"
     },
     {
       "start_utc": "2027-01-13T10:00:00Z",
       "region": "PAC",
-      "team1": "TBD",
+      "team1": "T1",
       "team2": "TBD",
       "best_of": 3,
       "event_name": "VCT 2027: Pacific Kickoff",
       "status": "Upcoming",
-      "url": "https://www.vlr.gg/800955/tbd-vct-2027-pacific-kickoff-ur2-a"
+      "url": "https://www.vlr.gg/800955/t1-vs-tbd-vct-2027-pacific-kickoff-ur2"
     },
     {
       "start_utc": "2027-01-13T13:00:00Z",
       "region": "PAC",
-      "team1": "TBD",
+      "team1": "VARREL",
       "team2": "TBD",
       "best_of": 3,
       "event_name": "VCT 2027: Pacific Kickoff",
       "status": "Upcoming",
-      "url": "https://www.vlr.gg/800956/tbd-vct-2027-pacific-kickoff-ur2-a"
+      "url": "https://www.vlr.gg/800956/varrel-vs-tbd-vct-2027-pacific-kickoff-ur2"
     },
     {
       "start_utc": "2027-01-14T10:00:00Z",
       "region": "PAC",
-      "team1": "TBD",
+      "team1": "Paper Rex",
       "team2": "TBD",
       "best_of": 3,
       "event_name": "VCT 2027: Pacific Kickoff",
       "status": "Upcoming",
-      "url": "https://www.vlr.gg/800957/tbd-vct-2027-pacific-kickoff-ur2-a"
+      "url": "https://www.vlr.gg/800957/paper-rex-vs-tbd-vct-2027-pacific-kickoff-ur2"
     },
     {
       "start_utc": "2027-01-14T13:00:00Z",
       "region": "PAC",
-      "team1": "TBD",
+      "team1": "FULL SENSE",
       "team2": "TBD",
       "best_of": 3,
       "event_name": "VCT 2027: Pacific Kickoff",
       "status": "Upcoming",
-      "url": "https://www.vlr.gg/800958/tbd-vct-2027-pacific-kickoff-ur2-a"
+      "url": "https://www.vlr.gg/800958/full-sense-vs-tbd-vct-2027-pacific-kickoff-ur2"
     },
     {
-      "start_utc": "2027-01-15T10:00:00Z",
-      "region": "PAC",
-      "team1": "TBD",
-      "team2": "TBD",
+      "start_utc": "2027-01-14T16:00:00Z",
+      "region": "EMEA",
+      "team1": "Mix My Miks",
+      "team2": "Gentle Mates",
       "best_of": 3,
-      "event_name": "VCT 2027: Pacific Kickoff",
-      "status": "Upcoming",
-      "url": "https://www.vlr.gg/800963/tbd-vct-2027-pacific-kickoff-mr1-a"
+      "event_name": "VCT 2027: EMEA Kickoff",
+      "status": "TBD",
+      "url": "https://www.vlr.gg/801905/mix-my-miks-vs-gentle-mates-vct-2027-emea-kickoff-ur1"
     },
     {
-      "start_utc": "2027-01-15T13:00:00Z",
-      "region": "PAC",
-      "team1": "TBD",
-      "team2": "TBD",
+      "start_utc": "2027-01-14T16:00:00Z",
+      "region": "EMEA",
+      "team1": "Mandatory",
+      "team2": "Galatasaray Esports",
       "best_of": 3,
-      "event_name": "VCT 2027: Pacific Kickoff",
-      "status": "Upcoming",
-      "url": "https://www.vlr.gg/800964/tbd-vct-2027-pacific-kickoff-mr1-a"
+      "event_name": "VCT 2027: EMEA Kickoff",
+      "status": "TBD",
+      "url": "https://www.vlr.gg/801906/mandatory-vs-galatasaray-esports-vct-2027-emea-kickoff-ur1"
     },
     {
-      "start_utc": "2027-01-16T10:00:00Z",
-      "region": "PAC",
-      "team1": "TBD",
-      "team2": "TBD",
+      "start_utc": "2027-01-14T16:00:00Z",
+      "region": "EMEA",
+      "team1": "Team Heretics",
+      "team2": "Barça eSports",
       "best_of": 3,
-      "event_name": "VCT 2027: Pacific Kickoff",
-      "status": "Upcoming",
-      "url": "https://www.vlr.gg/800965/tbd-vct-2027-pacific-kickoff-mr1-a"
+      "event_name": "VCT 2027: EMEA Kickoff",
+      "status": "TBD",
+      "url": "https://www.vlr.gg/801907/team-heretics-vs-bar-a-esports-vct-2027-emea-kickoff-ur1"
     },
     {
-      "start_utc": "2027-01-16T13:00:00Z",
-      "region": "PAC",
-      "team1": "TBD",
-      "team2": "TBD",
+      "start_utc": "2027-01-14T16:00:00Z",
+      "region": "EMEA",
+      "team1": "FNATIC",
+      "team2": "BBL Esports",
       "best_of": 3,
-      "event_name": "VCT 2027: Pacific Kickoff",
-      "status": "Upcoming",
-      "url": "https://www.vlr.gg/800966/tbd-vct-2027-pacific-kickoff-mr1-a"
+      "event_name": "VCT 2027: EMEA Kickoff",
+      "status": "TBD",
+      "url": "https://www.vlr.gg/801908/fnatic-vs-bbl-esports-vct-2027-emea-kickoff-ur1"
     }
   ],
   "archives": [

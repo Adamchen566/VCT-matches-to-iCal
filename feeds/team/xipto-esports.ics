@@ -6,4 +6,22 @@ METHOD:PUBLISH
 X-WR-CALNAME:VCT Xipto Esports
 X-PUBLISHED-TTL:PT24H
 X-WR-TIMEZONE:Australia/Sydney
+BEGIN:VEVENT
+SUMMARY:[PAC] TBD vs Xipto Esports (Bo3)
+DTSTART:20270112T130000Z
+DTEND:20270112T150000Z
+DTSTAMP:20261214T194505Z
+UID:vlr-800954@vct-calendar
+SEQUENCE:1
+CATEGORIES:VCT 2027: Pacific Kickoff,PAC
+DESCRIPTION:VCT 2027: Pacific Kickoff\n状态：Upcoming\n阶段：Uppe
+ r Round 1 Main Event\n赛制：Bo3\n比分：TBD\nVLR：https://www.vl
+ r.gg/800954/xipto-esports-vs-tbd-vct-2027-pacific-kickoff-ur1
+LAST-MODIFIED:20261214T194505Z
+LOCATION:VCT PAC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.vlr.gg/800954/xipto-esports-vs-tbd-vct-2027-pacific-kickof
+ f-ur1
+END:VEVENT
 END:VCALENDAR
