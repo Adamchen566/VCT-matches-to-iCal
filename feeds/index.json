@@ -2,7 +2,7 @@
   "calendar": {
     "name": "VCT Matches",
     "file": "vct_OnGoing.ics",
-    "matches": 92
+    "matches": 93
   },
   "events": [
     {
@@ -23,7 +23,7 @@
     {
       "name": "VCT 2027: EMEA Kickoff",
       "region": "EMEA",
-      "matches": 30
+      "matches": 31
     },
     {
       "name": "VCT 2027: Americas Kickoff",
@@ -58,7 +58,7 @@
       "code": "EMEA",
       "name": "欧洲、中东和非洲",
       "file": "feeds/region/EMEA.ics",
-      "matches": 30
+      "matches": 31
     },
     {
       "code": "CN",
@@ -560,6 +560,16 @@
   ],
   "upcoming": [
     {
+      "start_utc": "2027-01-03T20:00:00Z",
+      "region": "AMER",
+      "team1": "TBD",
+      "team2": "TBD",
+      "best_of": 3,
+      "event_name": "VCT 2027: Americas Kickoff",
+      "status": "Upcoming",
+      "url": "https://www.vlr.gg/801967/tbd-vct-2027-americas-kickoff-lr4"
+    },
+    {
       "start_utc": "2027-01-11T10:00:00Z",
       "region": "PAC",
       "team1": "QT DIG∞",
@@ -646,38 +656,28 @@
       "team2": "Gentle Mates",
       "best_of": 3,
       "event_name": "VCT 2027: EMEA Kickoff",
-      "status": "TBD",
+      "status": "Upcoming",
       "url": "https://www.vlr.gg/801905/mix-my-miks-vs-gentle-mates-vct-2027-emea-kickoff-ur1"
     },
     {
-      "start_utc": "2027-01-14T16:00:00Z",
+      "start_utc": "2027-01-14T19:00:00Z",
       "region": "EMEA",
       "team1": "Mandatory",
       "team2": "Galatasaray Esports",
       "best_of": 3,
       "event_name": "VCT 2027: EMEA Kickoff",
-      "status": "TBD",
+      "status": "Upcoming",
       "url": "https://www.vlr.gg/801906/mandatory-vs-galatasaray-esports-vct-2027-emea-kickoff-ur1"
     },
     {
-      "start_utc": "2027-01-14T16:00:00Z",
-      "region": "EMEA",
-      "team1": "Team Heretics",
-      "team2": "Barça eSports",
+      "start_utc": "2027-01-14T20:00:00Z",
+      "region": "AMER",
+      "team1": "LEVIATÁN",
+      "team2": "MIBR",
       "best_of": 3,
-      "event_name": "VCT 2027: EMEA Kickoff",
-      "status": "TBD",
-      "url": "https://www.vlr.gg/801907/team-heretics-vs-bar-a-esports-vct-2027-emea-kickoff-ur1"
-    },
-    {
-      "start_utc": "2027-01-14T16:00:00Z",
-      "region": "EMEA",
-      "team1": "FNATIC",
-      "team2": "BBL Esports",
-      "best_of": 3,
-      "event_name": "VCT 2027: EMEA Kickoff",
-      "status": "TBD",
-      "url": "https://www.vlr.gg/801908/fnatic-vs-bbl-esports-vct-2027-emea-kickoff-ur1"
+      "event_name": "VCT 2027: Americas Kickoff",
+      "status": "Upcoming",
+      "url": "https://www.vlr.gg/801939/leviat-n-vs-mibr-vct-2027-americas-kickoff-ur1"
     }
   ],
   "archives": [

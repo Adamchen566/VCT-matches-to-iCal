@@ -8,16 +8,17 @@ X-PUBLISHED-TTL:PT24H
 X-WR-TIMEZONE:Australia/Sydney
 BEGIN:VEVENT
 SUMMARY:[AMER] Shopify Rebellion Black vs Sentinels (Bo3)
-DTSTART:20270114T170000Z
-DTEND:20270114T190000Z
-DTSTAMP:20261214T194505Z
+DTSTART:20270115T230000Z
+DTEND:20270116T010000Z
+DTSTAMP:20261215T233117Z
 UID:vlr-801942@vct-calendar
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:VCT 2027: Americas Kickoff,AMER
-DESCRIPTION:VCT 2027: Americas Kickoff\n状态：TBD\n阶段：Upper R
- ound 1 TBD\n赛制：Bo3\n比分：TBD\nVLR：https://www.vlr.gg/801942/
- shopify-rebellion-black-vs-sentinels-vct-2027-americas-kickoff-ur1
-LAST-MODIFIED:20261214T194505Z
+DESCRIPTION:VCT 2027: Americas Kickoff\n状态：Upcoming\n阶段：Upp
+ er Round 1 Main Event\n赛制：Bo3\n比分：TBD\nVLR：https://www.v
+ lr.gg/801942/shopify-rebellion-black-vs-sentinels-vct-2027-americas-kickof
+ f-ur1
+LAST-MODIFIED:20261215T233117Z
 LOCATION:VCT AMER
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
