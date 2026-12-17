@@ -89,6 +89,13 @@
       "matches": 1
     },
     {
+      "slug": "9z-globant",
+      "name": "9z Globant",
+      "region": "AMER",
+      "file": "feeds/team/9z-globant.ics",
+      "matches": 1
+    },
+    {
       "slug": "a-team",
       "name": "A Team",
       "region": "CN",
