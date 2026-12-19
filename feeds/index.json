@@ -558,6 +558,13 @@
       "matches": 1
     },
     {
+      "slug": "yfp",
+      "name": "YFP",
+      "region": "AMER",
+      "file": "feeds/team/yfp.ics",
+      "matches": 1
+    },
+    {
       "slug": "zeta-division",
       "name": "ZETA DIVISION",
       "region": "PAC",
