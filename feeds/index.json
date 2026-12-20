@@ -574,16 +574,6 @@
   ],
   "upcoming": [
     {
-      "start_utc": "2027-01-03T20:00:00Z",
-      "region": "AMER",
-      "team1": "TBD",
-      "team2": "TBD",
-      "best_of": 3,
-      "event_name": "VCT 2027: Americas Kickoff",
-      "status": "Upcoming",
-      "url": "https://www.vlr.gg/801967/tbd-vct-2027-americas-kickoff-lr4"
-    },
-    {
       "start_utc": "2027-01-11T10:00:00Z",
       "region": "PAC",
       "team1": "QT DIG∞",
@@ -692,6 +682,16 @@
       "event_name": "VCT 2027: Americas Kickoff",
       "status": "Upcoming",
       "url": "https://www.vlr.gg/801939/leviat-n-vs-mibr-vct-2027-americas-kickoff-ur1"
+    },
+    {
+      "start_utc": "2027-01-14T23:00:00Z",
+      "region": "AMER",
+      "team1": "9z Globant",
+      "team2": "2Game Esports",
+      "best_of": 3,
+      "event_name": "VCT 2027: Americas Kickoff",
+      "status": "Upcoming",
+      "url": "https://www.vlr.gg/801940/9z-globant-vs-2game-esports-vct-2027-americas-kickoff-ur1"
     }
   ],
   "archives": [

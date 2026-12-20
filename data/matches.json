@@ -1605,7 +1605,7 @@
     },
     "801967": {
       "best_of": 3,
-      "end_utc": "2027-01-03T22:00:00Z",
+      "end_utc": "2027-02-03T22:00:00Z",
       "event_id": 3178,
       "event_name": "VCT 2027: Americas Kickoff",
       "match_id": "801967",
@@ -1613,12 +1613,12 @@
       "region": "AMER",
       "score1": null,
       "score2": null,
-      "sequence": 1,
-      "start_utc": "2027-01-03T20:00:00Z",
+      "sequence": 2,
+      "start_utc": "2027-02-03T20:00:00Z",
       "status": "Upcoming",
       "team1": "TBD",
       "team2": "TBD",
-      "updated_at": "2026-12-15T23:31:17Z",
+      "updated_at": "2026-12-20T09:36:44Z",
       "url": "https://www.vlr.gg/801967/tbd-vct-2027-americas-kickoff-lr4"
     },
     "801968": {
