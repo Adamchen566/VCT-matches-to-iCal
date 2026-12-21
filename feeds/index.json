@@ -464,7 +464,7 @@
       "name": "Sharper Esports",
       "region": "PAC",
       "file": "feeds/team/sharper-esports.ics",
-      "matches": 0
+      "matches": 1
     },
     {
       "slug": "shopify-rebellion-black",
@@ -606,12 +606,12 @@
     {
       "start_utc": "2027-01-12T13:00:00Z",
       "region": "PAC",
-      "team1": "TBD",
+      "team1": "Sharper Esports",
       "team2": "Xipto Esports",
       "best_of": 3,
       "event_name": "VCT 2027: Pacific Kickoff",
       "status": "Upcoming",
-      "url": "https://www.vlr.gg/800954/xipto-esports-vs-tbd-vct-2027-pacific-kickoff-ur1"
+      "url": "https://www.vlr.gg/800954/sharper-esports-vs-xipto-esports-vct-2027-pacific-kickoff-ur1"
     },
     {
       "start_utc": "2027-01-13T10:00:00Z",
