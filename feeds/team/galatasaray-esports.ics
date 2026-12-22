@@ -6,22 +6,4 @@ METHOD:PUBLISH
 X-WR-CALNAME:VCT Galatasaray Esports
 X-PUBLISHED-TTL:PT24H
 X-WR-TIMEZONE:Australia/Sydney
-BEGIN:VEVENT
-SUMMARY:[EMEA] Mandatory vs Galatasaray Esports (Bo3)
-DTSTART:20270114T190000Z
-DTEND:20270114T210000Z
-DTSTAMP:20261215T233117Z
-UID:vlr-801906@vct-calendar
-SEQUENCE:1
-CATEGORIES:VCT 2027: EMEA Kickoff,EMEA
-DESCRIPTION:VCT 2027: EMEA Kickoff\n状态：Upcoming\n阶段：Upper 
- Round 1 Main Event\n赛制：Bo3\n比分：TBD\nVLR：https://www.vlr.g
- g/801906/mandatory-vs-galatasaray-esports-vct-2027-emea-kickoff-ur1
-LAST-MODIFIED:20261215T233117Z
-LOCATION:VCT EMEA
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-URL:https://www.vlr.gg/801906/mandatory-vs-galatasaray-esports-vct-2027-em
- ea-kickoff-ur1
-END:VEVENT
 END:VCALENDAR

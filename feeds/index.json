@@ -264,11 +264,18 @@
       "matches": 1
     },
     {
+      "slug": "galatasaray",
+      "name": "Galatasaray",
+      "region": "EMEA",
+      "file": "feeds/team/galatasaray.ics",
+      "matches": 1
+    },
+    {
       "slug": "galatasaray-esports",
       "name": "Galatasaray Esports",
       "region": "EMEA",
       "file": "feeds/team/galatasaray-esports.ics",
-      "matches": 1
+      "matches": 0
     },
     {
       "slug": "gam-esports",
@@ -667,7 +674,7 @@
       "start_utc": "2027-01-14T19:00:00Z",
       "region": "EMEA",
       "team1": "Mandatory",
-      "team2": "Galatasaray Esports",
+      "team2": "Galatasaray",
       "best_of": 3,
       "event_name": "VCT 2027: EMEA Kickoff",
       "status": "Upcoming",
