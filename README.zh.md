@@ -109,6 +109,16 @@ python GUI.py
 
 每一列的含义见 [`data/stats/README.md`](data/stats/README.md)。数据由 `vlr_stats.py` 抓取和解析，`analyze_stats.py` 生成汇总表。
 
+## 赛前简报
+
+**[打开简报](https://adamchen566.github.io/VCT-matches-to-iCal/brief.html)**（英文）：选自己的队和对手，得到一页可以打印的简报：先练什么、对手哪种回合最弱、选图偏向哪张。每个数字旁边都有样本数。
+
+- 每个胜率都和当季所有队伍的平均比。至少 30 回合，而且 95% 区间不包含平均值，才标成明显差距。
+- 选图建议只能当参考：只用当季更早的比赛去猜，4,250 张图里猜对 54.5%。
+- 例子：2026 年 Cloud9 的进攻手枪局 48 局赢 13 局（27%，平均 51%），在回合数够的 48 支队里最低；2025 年是 45 局赢 22 局。
+
+`python coach_brief.py` 从 CSV 重新生成 `data/stats/brief.json`，文件过期时测试会失败。
+
 ## 自己运行
 
 需要 Python 3.11 及以上，Windows、macOS、Linux 都可以。

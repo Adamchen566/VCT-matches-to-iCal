@@ -1,0 +1,372 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>C9 Match Brief</title>
+<meta name="description" content="A one-page pre-match brief for VALORANT coaches, with the sample size next to every number.">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#14130f">
+<meta property="og:type" content="website">
+<meta property="og:title" content="C9 Match Brief">
+<meta property="og:description" content="Pistol rounds, buy rounds and map pool for any VCT match-up, with the sample size next to every number.">
+<link rel="icon" href="images/icon.svg" type="image/svg+xml">
+<style>
+  /* Amber Night tokens, shared with stats.html */
+  :root {
+    --bg-base: #14130f; --bg-surface: #1c1a15; --bg-raised: #25221b; --bg-overlay: #2e2a22;
+    --border-subtle: #34302a; --border-control: #756c5b;
+    --text-primary: #f5f0e1; --text-secondary: #bdb5a3; --text-muted: #958c7b;
+    --primary: #f5c542; --primary-subtle: #3a3016; --primary-border: #6b5620; --on-primary: #1f1803;
+    --secondary: #84a9d6; --secondary-hover: #9dbce2;
+    --focus-ring: #ffd666;
+    /* chart colours, validated for the dark surface (OKLCH L 0.48-0.67, C >= 0.10) */
+    --series-a: #b8891c; --series-b: #5b8ed6; --neutral: #4a463d;
+    --radius-sm: 4px; --radius-md: 8px; --radius-lg: 14px; --radius-pill: 999px;
+    --font-display: "Bricolage Grotesque", "Noto Sans SC", "PingFang SC", "Microsoft YaHei UI", "Microsoft YaHei", system-ui, sans-serif;
+    --font-body: "Noto Sans SC", "PingFang SC", "Microsoft YaHei UI", "Microsoft YaHei", system-ui, sans-serif;
+    --font-mono: "JetBrains Mono", "Cascadia Mono", Consolas, Menlo, monospace;
+  }
+  * { box-sizing: border-box; }
+  html { background: var(--bg-base); }
+  body { margin: 0; background: var(--bg-base); color: var(--text-primary); font: 15px/1.6 var(--font-body); -webkit-font-smoothing: antialiased; }
+  a { color: var(--secondary); text-underline-offset: 3px; }
+  a:hover { color: var(--secondary-hover); }
+  :focus-visible { outline: 2px solid var(--focus-ring); outline-offset: 2px; }
+  .page { max-width: 1080px; margin: 0 auto; padding: 0 24px 40px; }
+  .topbar { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 20px 0; font-size: 13px; }
+  .topbar strong { font: 700 15px var(--font-display); }
+  .topbar nav { display: flex; gap: 16px; }
+
+  .setup { display: flex; flex-wrap: wrap; gap: 12px; align-items: end; padding-bottom: 20px; border-bottom: 1px solid var(--border-subtle); }
+  .setup label { display: grid; gap: 4px; font-size: 13px; color: var(--text-muted); }
+  .setup select, .setup button { min-height: 40px; padding: 0 12px; border-radius: var(--radius-md); border: 1px solid var(--border-control); background: var(--bg-surface); color: var(--text-primary); font: 15px var(--font-body); }
+  .setup select { max-width: 240px; }
+  .setup button { cursor: pointer; }
+  .setup button:hover { background: var(--bg-overlay); }
+  .setup .end { margin-left: auto; }
+
+  h1 { margin: 28px 0 4px; font: 700 clamp(26px, 4.4vw, 38px)/1.2 var(--font-display); letter-spacing: -0.01em; text-wrap: balance; }
+  .sub { margin: 0; color: var(--text-secondary); }
+  h2 { margin: 40px 0 4px; font: 700 22px/1.3 var(--font-display); }
+  h3 { margin: 0; font: 700 16px/1.4 var(--font-display); }
+  .hint { margin: 0 0 16px; color: var(--text-muted); font-size: 13px; max-width: 64em; }
+
+  .calls { list-style: none; margin: 24px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+  .calls li { display: flex; flex-direction: column; gap: 8px; padding: 16px; border: 1px solid var(--border-subtle); border-radius: var(--radius-lg); background: var(--bg-surface); }
+  .calls li.lead { border-color: var(--primary-border); background: var(--primary-subtle); }
+  .calls .who { font-size: 13px; color: var(--text-secondary); }
+  .calls h3 { font-size: 19px; }
+  .calls p { margin: 0; font-size: 14px; color: var(--text-secondary); }
+  .calls .tag { margin-top: auto; }
+
+  .tag { align-self: start; display: inline-block; padding: 1px 10px; border-radius: var(--radius-pill); border: 1px solid var(--border-control); font-size: 12px; color: var(--text-secondary); white-space: nowrap; }
+  .tag.clear { border-color: var(--primary); color: var(--primary); }
+
+  .legend { display: flex; flex-wrap: wrap; gap: 8px 20px; margin: 0 0 12px; font-size: 13px; color: var(--text-secondary); }
+  .legend i { display: inline-block; vertical-align: -1px; margin-right: 6px; }
+  .legend .dot { width: 10px; height: 10px; border-radius: 50%; }
+  .legend .range { width: 22px; height: 4px; border-radius: 2px; vertical-align: 3px; background: var(--border-control); }
+  .legend .avg { width: 2px; height: 14px; vertical-align: -3px; background: var(--text-primary); }
+
+  .panel { padding: 16px; border: 1px solid var(--border-subtle); border-radius: var(--radius-lg); background: var(--bg-surface); }
+  .signal { display: grid; grid-template-columns: 190px 1fr 210px; gap: 2px 16px; align-items: center; padding: 10px 0; border-top: 1px solid var(--border-subtle); }
+  .signal:first-child { border-top: 0; padding-top: 0; }
+  .signal .name { grid-row: span 2; font-size: 14px; }
+  .signal .name small { display: block; color: var(--text-muted); font-size: 12px; }
+  .lane { position: relative; height: 20px; }
+  .lane::before { content: ""; position: absolute; left: 0; right: 0; top: 50%; height: 1px; background: var(--border-subtle); }
+  .lane .range { position: absolute; top: 8px; height: 4px; border-radius: 2px; opacity: .5; }
+  .lane .dot { position: absolute; top: 5px; width: 10px; height: 10px; margin-left: -5px; border-radius: 50%; }
+  .lane .avg { position: absolute; top: 1px; bottom: 1px; width: 2px; margin-left: -1px; background: var(--text-primary); }
+  .us .range, .us .dot, .legend .us { background: var(--series-a); }
+  .them .range, .them .dot, .legend .them { background: var(--series-b); }
+  .read { font: 13px var(--font-mono); font-variant-numeric: tabular-nums; color: var(--text-secondary); white-space: nowrap; }
+  .read b { color: var(--text-primary); font-weight: 600; }
+  .read .few { color: var(--text-muted); }
+  .scale { display: grid; grid-template-columns: 190px 1fr 210px; gap: 16px; font: 12px var(--font-mono); color: var(--text-muted); }
+  .scale div { display: flex; justify-content: space-between; }
+
+  .scroll { overflow-x: auto; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th { padding: 6px 10px; text-align: right; font-weight: 500; font-size: 13px; color: var(--text-muted); white-space: nowrap; }
+  td { padding: 9px 10px; border-top: 1px solid var(--border-subtle); text-align: right; font: 13px var(--font-mono); font-variant-numeric: tabular-nums; white-space: nowrap; }
+  th:first-child, td:first-child { text-align: left; padding-left: 0; }
+  td:first-child { font: 600 14px var(--font-body); }
+  td small { color: var(--text-muted); font-size: 12px; }
+  td.words { font-family: var(--font-body); }
+  .none { color: var(--text-muted); }
+
+  .form { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .form ul { list-style: none; margin: 8px 0 0; padding: 0; font-size: 14px; }
+  .form li { display: flex; gap: 12px; padding: 6px 0; border-top: 1px solid var(--border-subtle); }
+  .form li time { color: var(--text-muted); font: 13px/1.7 var(--font-mono); }
+  .form li span:last-child { margin-left: auto; font: 13px/1.7 var(--font-mono); }
+
+  .limits { margin: 8px 0 0; padding-left: 20px; color: var(--text-secondary); font-size: 14px; max-width: 64em; }
+  .limits li { margin-bottom: 4px; }
+  footer { margin-top: 32px; padding-top: 16px; border-top: 1px solid var(--border-subtle); color: var(--text-muted); font-size: 13px; }
+
+  @media (max-width: 760px) {
+    .page { padding: 0 16px 32px; }
+    .calls, .form { grid-template-columns: 1fr; }
+    .setup label { flex: 1 1 140px; }
+    .setup select { width: 100%; max-width: none; }
+    .setup .end { margin-left: 0; }
+    .signal { grid-template-columns: 1fr 150px; }
+    .signal .name { grid-row: auto; grid-column: 1 / -1; }
+    .scale { grid-template-columns: 1fr 150px; font-size: 11px; }
+    .scale span:first-child { display: none; }
+  }
+  @page { size: A4; margin: 10mm; }
+  @media print {
+    :root { color-scheme: light; --bg-base: #fff; --bg-surface: #fff; --primary-subtle: #fff; --text-primary: #111; --text-secondary: #333; --text-muted: #555; --border-subtle: #ccc; --primary: #8f5600; }
+    html, body { background: #fff; font-size: 12px; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    .topbar, .setup, .form, .screen, footer { display: none; }
+    h1 { margin-top: 0; } h2 { margin-top: 16px; } .page { padding: 0; }
+    .page { zoom: .84; } h1 { font-size: 24px; } h2 { font-size: 16px; } .hint { font-size: 11px; margin-bottom: 6px; }
+    .calls { grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 10px; }
+    .calls li { padding: 10px; gap: 4px; } .calls h3 { font-size: 14px; } .calls p, .limits { font-size: 11px; }
+    .panel { padding: 10px; } .legend { margin-bottom: 6px; font-size: 11px; }
+    .signal, .scale { grid-template-columns: 150px 1fr 150px; } .signal { padding: 4px 0; } .signal .name { grid-row: span 2; grid-column: auto; font-size: 12px; }
+    .scale span:first-child { display: block; } .lane { height: 16px; } .lane .range { top: 6px; } .lane .dot { top: 3px; }
+    .read { font-size: 11px; } .tag { padding: 0 6px; font-size: 10px; } td { padding: 4px 8px; font-size: 11px; } td:first-child { font-size: 12px; } th { padding: 2px 8px; font-size: 11px; }
+    .panel, .calls li { break-inside: avoid; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+  <header class="topbar">
+    <strong>C9 Match Brief</strong>
+    <nav><a href="stats.html">All VCT statistics</a><a href="https://github.com/Adamchen566/VCT-matches-to-iCal">GitHub</a></nav>
+  </header>
+  <main>
+    <form class="setup" onsubmit="return false">
+      <label>Your team <select id="team"></select></label>
+      <label>Opponent <select id="opponent"></select></label>
+      <label>Season <select id="season"></select></label>
+      <button type="button" class="end" id="print">Print one page</button>
+    </form>
+
+    <h1 id="title">Loading match data</h1>
+    <p class="sub" id="subtitle"></p>
+    <ol class="calls" id="calls"></ol>
+
+    <h2>Rounds: where the gaps are</h2>
+    <p class="hint">Share of rounds won. The bar is the range the true rate probably sits in: short bar, more rounds. When it does not touch the average line, the gap is clear.</p>
+    <div class="legend" id="legend"></div>
+    <div class="panel">
+      <div id="signals"></div>
+      <div class="scale"><span></span><div><i>0%</i><i>25%</i><i>50%</i><i>75%</i><i>100%</i></div><span></span></div>
+    </div>
+
+    <h2>Maps: current pool</h2>
+    <p class="hint" id="map-hint"></p>
+    <div class="panel scroll"><table id="maps"></table></div>
+
+    <h2 class="screen">Last five matches</h2>
+    <div class="form" id="form"></div>
+
+    <h2>How far to trust this</h2>
+    <ul class="limits" id="limits"></ul>
+  </main>
+  <footer>Data from public match pages on <a href="https://www.vlr.gg">vlr.gg</a>, collected in November 2026. Not affiliated with Cloud9, Riot Games or vlr.gg.</footer>
+</div>
+
+<script>
+(function () {
+  "use strict";
+  var CLOUD9 = "188", data, season, us, them;
+  var WHEN = {
+    atk_pistol: "Attack pistols", def_pistol: "Defence pistols", after_win: "the round after a won pistol", after_loss: "the round after a lost pistol",
+    full_full: "even full-buy rounds", full_half: "full buys against half buys", half_full: "half buys against full buys"
+  };
+  var DRILL = {
+    atk_pistol: "Work on attack pistols", def_pistol: "Work on defence pistols", after_win: "Convert won pistols", after_loss: "Rework the round after a lost pistol",
+    full_full: "Work on even gun rounds", full_half: "Close out rounds with a gun lead", half_full: "Rework half-buy rounds"
+  };
+  var PRESS = {
+    atk_pistol: "Their attack pistols are weak", def_pistol: "Their defence pistols are weak", after_win: "They drop rounds after a won pistol", after_loss: "They rarely answer a lost pistol",
+    full_full: "They lose even gun rounds", full_half: "They let gun leads slip", half_full: "Their half buys rarely work"
+  };
+  var TAG = { clear: "Clear gap", open: "Could be chance", few: "Too few rounds" };
+
+  function $(id) { return document.getElementById(id); }
+  function el(tag, attrs, children) {
+    var node = document.createElement(tag);
+    Object.keys(attrs || {}).forEach(function (key) {
+      if (key === "text") node.textContent = attrs[key]; else node.setAttribute(key, attrs[key]);
+    });
+    [].concat(children || []).forEach(function (child) { if (child) node.append(child); });
+    return node;
+  }
+  function pct(value) { return Math.round(value * 100) + "%"; }
+  function rate(pair) { return pair[1] ? pair[0] / pair[1] : null; }
+  function ordinal(n) { var t = n % 100, s = t > 10 && t < 14 ? "th" : ["th", "st", "nd", "rd"][n % 10] || "th"; return n + s; }
+  function place(rank) {
+    if (!rank) return "";
+    var from = rank[0] === 1 ? "lowest" : ordinal(rank[0]) + " lowest";
+    return rank[0] * 2 <= rank[1] ? from + " of " + rank[1] + " teams" : "";
+  }
+  // same rule as map_strength() in coach_brief.py
+  function strength(entry) { var n = entry ? entry.rounds : [0, 0]; return (n[0] + data.map_prior / 2) / (n[1] + data.map_prior); }
+
+  // The weakest signal: clear gaps first, then the largest shortfall.
+  function weakest(team) {
+    var list = Object.keys(data.signals).map(function (key) {
+      var s = team.signals[key], base = season.average[key];
+      return { key: key, s: s, base: base, gap: rate(s.n) === null || base === null ? 0 : rate(s.n) - base };
+    }).filter(function (item) { return item.s.evidence !== "few" && item.gap < 0; });
+    return list.sort(function (a, b) {
+      return (b.s.evidence === "clear") - (a.s.evidence === "clear") || a.gap - b.gap;
+    })[0];
+  }
+  function mapLeans() {
+    return season.pool.map(function (name) {
+      var a = us.maps[name], b = them.maps[name];
+      return { name: name, a: a, b: b, lean: strength(a) - strength(b), seen: Math.min(a ? a.maps[1] : 0, b ? b.maps[1] : 0) };
+    }).sort(function (x, y) { return y.lean - x.lean; });
+  }
+
+  function call(who, title, text, tag, lead) {
+    return el("li", lead ? { class: "lead" } : {}, [
+      el("span", { class: "who", text: who }), el("h3", { text: title }), el("p", { text: text }),
+      el("span", { class: "tag" + (tag === "clear" ? " clear" : ""), text: TAG[tag] || tag })
+    ]);
+  }
+  function explain(item, id) {
+    var text = "Won " + item.s.n[0] + " of " + item.s.n[1] + " (" + pct(rate(item.s.n)) + "). Average: " + pct(item.base) + ".";
+    var where = place(item.s.rank);
+    if (where) text += " That is the " + where + ".";
+    var before = data.seasons[$("season").value - 1], old = before && before.teams[id] && before.teams[id].signals[item.key];
+    return old && old.n[1] >= data.min_sample ? text + " The season before: " + pct(rate(old.n)) + "." : text;
+  }
+  function renderCalls(leans) {
+    var box = $("calls"); box.textContent = "";
+    var mine = weakest(us), theirs = weakest(them);
+    box.append(mine ? call("Practise first", DRILL[mine.key], explain(mine, $("team").value), mine.s.evidence, mine.s.evidence === "clear")
+      : call("Practise first", "No weak spot stands out", "Every round type with enough data is at or above average.", "No gap found"));
+    box.append(theirs ? call("Against " + them.name, PRESS[theirs.key], explain(theirs, $("opponent").value), theirs.s.evidence, theirs.s.evidence === "clear")
+      : call("Against " + them.name, "No weak spot stands out", "Every round type with enough data is at or above average.", "No gap found"));
+    var best = leans[0], worst = leans[leans.length - 1];
+    function record(who, entry) { return who + (entry && entry.maps[1] ? " won " + entry.maps[0] + " of " + entry.maps[1] : " have not played it"); }
+    function line(item) { return item.name + ": " + record("you", item.a) + ", " + record("they", item.b) + "."; }
+    var bans = best.b ? best.b.ban : 0;
+    var note = bans * 3 >= them.vetoes && bans ? " Expect a ban: they removed " + best.name + " in " + bans + " of " + them.vetoes + " vetoes." : "";
+    box.append(call("Veto", "Lean to " + best.name + ", away from " + worst.name, line(best) + " " + line(worst) + note, "Weak evidence"));
+  }
+
+  function lane(cls, s, base, name) {
+    var p = rate(s.n);
+    var node = el("div", { class: "lane " + cls, role: "img", "aria-label": p === null ? name + ": no rounds" : name + ": " + pct(p) + ", average " + pct(base) });
+    if (p !== null) {
+      var range = el("span", { class: "range" }), dot = el("span", { class: "dot" });
+      range.style.left = s.ci[0] * 100 + "%"; range.style.width = (s.ci[1] - s.ci[0]) * 100 + "%";
+      dot.style.left = p * 100 + "%";
+      node.append(range, dot);
+    }
+    if (base !== null) { var avg = el("span", { class: "avg" }); avg.style.left = base * 100 + "%"; node.append(avg); }
+    return node;
+  }
+  function read(s) {
+    var p = rate(s.n);
+    if (p === null) return el("span", { class: "read" }, el("span", { class: "few", text: "no data" }));
+    return el("span", { class: "read" }, [el("b", { text: pct(p) }), " " + s.n[0] + "/" + s.n[1] + " ",
+      s.evidence === "open" ? null : el("span", { class: s.evidence === "few" ? "few" : "tag clear", text: s.evidence === "few" ? "too few" : "clear" })]);
+  }
+  function renderSignals() {
+    var box = $("signals"); box.textContent = "";
+    Object.keys(data.signals).forEach(function (key) {
+      var base = season.average[key];
+      box.append(el("div", { class: "signal" }, [
+        el("div", { class: "name" }, [data.signals[key], el("small", { text: base === null ? "no average" : "average " + pct(base) })]),
+        lane("us", us.signals[key], base, us.name), read(us.signals[key]),
+        lane("them", them.signals[key], base, them.name), read(them.signals[key])
+      ]));
+    });
+    var legend = $("legend"); legend.textContent = "";
+    [["dot us", us.name], ["dot them", them.name], ["range", "95% range"], ["avg", "Average of all teams, " + $("season").value]].forEach(function (item) {
+      legend.append(el("span", {}, [el("i", { class: item[0] }), item[1]]));
+    });
+  }
+
+  function renderMaps(leans) {
+    var table = $("maps"); table.textContent = "";
+    table.append(el("thead", {}, el("tr", {}, ["Map", "Lean", us.tag + " won", us.tag + " rounds", us.tag + " pick / ban", them.tag + " won", them.tag + " rounds", them.tag + " pick / ban"].map(function (text) { return el("th", { scope: "col", text: text }); }))));
+    function side(entry) {
+      if (!entry || !entry.maps[1]) return [el("td", { class: "none", text: "not played" }), el("td", { class: "none", text: "–" })];
+      return [el("td", { text: entry.maps[0] + "/" + entry.maps[1] }), el("td", {}, [pct(rate(entry.rounds)) + " ", el("small", { text: "of " + entry.rounds[1] })])];
+    }
+    function veto(entry) { return el("td", { text: entry ? entry.pick + " / " + entry.ban : "0 / 0" }); }
+    table.append(el("tbody", {}, leans.map(function (item) {
+      var points = Math.round(item.lean * 100);
+      var text = points === 0 ? "Even" : (points > 0 ? us.tag : them.tag) + " +" + Math.abs(points);
+      return el("tr", {}, [el("td", { text: item.name }), el("td", { class: "words" }, [text, item.seen < 5 ? el("small", { text: " few maps" }) : null])]
+        .concat(side(item.a), veto(item.a), side(item.b), veto(item.b)));
+    })));
+    var hit = data.backtest.n;
+    $("map-hint").textContent = "Lean compares rounds won on the map, in points, after pulling small samples towards 50%. Treat it as a tie-breaker: tested on " +
+      hit[1].toLocaleString("en") + " maps from " + data.backtest.years.join(" to ") + " with only earlier matches, it named the winner " + (100 * hit[0] / hit[1]).toFixed(1) + "% of the time.";
+  }
+
+  function renderForm() {
+    var box = $("form"); box.textContent = "";
+    [us, them].forEach(function (team) {
+      box.append(el("div", { class: "panel" }, [el("h3", { text: team.name }), el("ul", {}, team.recent.map(function (m) {
+        return el("li", {}, [el("time", { text: m.date.slice(5) }), el("a", { href: m.url, text: season.teams[m.vs].name }), el("span", { text: (m.won ? "Won " : "Lost ") + m.score })]);
+      }))]));
+    });
+  }
+  function renderLimits() {
+    var box = $("limits"); box.textContent = "";
+    [
+      "This shows where to look, not why. Check match video before changing a plan.",
+      "In the " + Object.keys(data.seasons).pop() + " season " + data.compared[0] + " of " + data.compared[1] + " team comparisons are marked clear. About " + Math.round(data.compared[1] * 0.05) + " would be by luck alone.",
+      "Rates under " + data.min_sample + " rounds are never called clear. Records cover the whole season, so roster changes are mixed in.",
+      "Teams mostly play inside their own region, and the average covers all regions. Most Chinese matches have no economy data."
+    ].forEach(function (text) { box.append(el("li", { text: text })); });
+  }
+
+  function options(select, items, value) {
+    select.textContent = "";
+    items.forEach(function (item) { select.append(el("option", { value: item[0], text: item[1] })); });
+    select.value = value;
+  }
+  function render(teamId, opponentId, year) {
+    season = data.seasons[year] || data.seasons[Object.keys(data.seasons).pop()];
+    year = Object.keys(data.seasons).find(function (key) { return data.seasons[key] === season; });
+    var ids = Object.keys(season.teams).sort(function (a, b) { return season.teams[a].name.localeCompare(season.teams[b].name, "en"); });
+    if (!season.teams[teamId]) teamId = season.teams[CLOUD9] ? CLOUD9 : ids[0];
+    us = season.teams[teamId];
+    if (!season.teams[opponentId] || opponentId === teamId) {
+      // latest opponent with enough matches to say something about
+      opponentId = (us.recent.find(function (m) { return season.teams[m.vs].matches[1] >= 10; }) || us.recent[0]).vs;
+    }
+    them = season.teams[opponentId];
+    var list = ids.map(function (id) { return [id, season.teams[id].name]; });
+    options($("team"), list, teamId);
+    options($("opponent"), list.filter(function (item) { return item[0] !== teamId; }), opponentId);
+    options($("season"), Object.keys(data.seasons).reverse().map(function (key) { return [key, key]; }), year);
+    $("title").textContent = us.name + " vs " + them.name;
+    $("subtitle").textContent = year + " season, " + season.from + " to " + season.to + ". " + us.name + " won " + us.matches[0] + " of " + us.matches[1] + " matches, " + them.name + " " + them.matches[0] + " of " + them.matches[1] + ".";
+    var leans = mapLeans();
+    renderCalls(leans); renderSignals(); renderMaps(leans); renderForm(); renderLimits();
+    history.replaceState(null, "", "?" + new URLSearchParams({ team: teamId, opponent: opponentId, season: year }));
+  }
+  function update() { render($("team").value, $("opponent").value, $("season").value); }
+
+  fetch("data/stats/brief.json").then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).then(function (json) {
+    data = json;
+    var query = new URLSearchParams(location.search);
+    render(query.get("team") || CLOUD9, query.get("opponent"), query.get("season"));
+    ["team", "opponent", "season"].forEach(function (id) { $(id).addEventListener("change", update); });
+    $("print").addEventListener("click", function () { window.print(); });
+  }).catch(function () {
+    $("title").textContent = "Match data did not load";
+    $("subtitle").textContent = "Reload the page. If you opened the file directly, run python -m http.server in this folder first.";
+  });
+})();
+</script>
+</body>
+</html>

@@ -109,6 +109,16 @@ Beyond the schedule, the repository keeps detailed statistics parsed from vlr.gg
 
 Every column is described in [`data/stats/README.md`](data/stats/README.md) (in Chinese). `vlr_stats.py` downloads and parses the pages, and `analyze_stats.py` builds the summaries.
 
+## Coach brief
+
+**[Open the brief](https://adamchen566.github.io/VCT-matches-to-iCal/brief.html)**: pick your team and an opponent and get one page to print. It names the first thing to practise, the opponent's weakest round type and a veto lean, with the sample size next to every number.
+
+- Each rate is compared with the average of all teams that season. It is called a clear gap only with at least 30 rounds and a 95% range that does not include the average.
+- The map lean is a tie-breaker. Tested on 4,250 maps with only earlier matches of the season, it named the winner 54.5% of the time.
+- Example: in 2026 Cloud9 won 13 of 48 attack pistols (27%, average 51%), the lowest of the 48 teams with enough rounds. In 2025 they won 22 of 45.
+
+`python coach_brief.py` rebuilds `data/stats/brief.json` from the CSV files. Tests fail if the committed file is out of date.
+
 ## Run it yourself
 
 Python 3.11 or newer, on Windows, macOS or Linux.
