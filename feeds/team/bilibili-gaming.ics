@@ -6,4 +6,22 @@ METHOD:PUBLISH
 X-WR-CALNAME:VCT Bilibili Gaming
 X-PUBLISHED-TTL:PT24H
 X-WR-TIMEZONE:Australia/Sydney
+BEGIN:VEVENT
+SUMMARY:[CN] Trace Esports vs Bilibili Gaming (Bo3)
+DTSTART:20270115T090000Z
+DTEND:20270115T110000Z
+DTSTAMP:20261230T105901Z
+UID:vlr-805806@vct-calendar
+SEQUENCE:0
+CATEGORIES:VCT 2027: China Kickoff,CN
+DESCRIPTION:VCT 2027: China Kickoff\n状态：Upcoming\n阶段：Upper
+  Round 1 Main Event\n赛制：Bo3\n比分：TBD\nVLR：https://www.vlr
+ .gg/805806/trace-esports-vs-bilibili-gaming-vct-2027-china-kickoff-ur1
+LAST-MODIFIED:20261230T105901Z
+LOCATION:VCT CN
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.vlr.gg/805806/trace-esports-vs-bilibili-gaming-vct-2027-ch
+ ina-kickoff-ur1
+END:VEVENT
 END:VCALENDAR

@@ -2,7 +2,7 @@
   "calendar": {
     "name": "VCT Matches",
     "file": "vct_OnGoing.ics",
-    "matches": 93
+    "matches": 124
   },
   "events": [
     {
@@ -38,7 +38,7 @@
     {
       "name": "VCT 2027: China Kickoff",
       "region": "CN",
-      "matches": 0
+      "matches": 31
     }
   ],
   "regions": [
@@ -64,7 +64,7 @@
       "code": "CN",
       "name": "中国",
       "file": "feeds/region/CN.ics",
-      "matches": 0
+      "matches": 31
     },
     {
       "code": "INTL",
@@ -100,14 +100,21 @@
       "name": "A Team",
       "region": "CN",
       "file": "feeds/team/a-team.ics",
-      "matches": 0
+      "matches": 1
     },
     {
       "slug": "all-gamers",
       "name": "All Gamers",
       "region": "CN",
       "file": "feeds/team/all-gamers.ics",
-      "matches": 0
+      "matches": 1
+    },
+    {
+      "slug": "any-questions-gaming",
+      "name": "Any Questions Gaming",
+      "region": "CN",
+      "file": "feeds/team/any-questions-gaming.ics",
+      "matches": 1
     },
     {
       "slug": "barca-esports",
@@ -135,7 +142,7 @@
       "name": "Bilibili Gaming",
       "region": "CN",
       "file": "feeds/team/bilibili-gaming.ics",
-      "matches": 0
+      "matches": 1
     },
     {
       "slug": "cloud9",
@@ -163,14 +170,14 @@
       "name": "Dragon Ranger Gaming",
       "region": "CN",
       "file": "feeds/team/dragon-ranger-gaming.ics",
-      "matches": 0
+      "matches": 1
     },
     {
       "slug": "edward-gaming",
       "name": "EDward Gaming",
       "region": "CN",
       "file": "feeds/team/edward-gaming.ics",
-      "matches": 0
+      "matches": 1
     },
     {
       "slug": "eintracht-frankfurt",
@@ -317,7 +324,7 @@
       "name": "JD Gaming",
       "region": "CN",
       "file": "feeds/team/jd-gaming.ics",
-      "matches": 0
+      "matches": 1
     },
     {
       "slug": "joblife",
@@ -415,7 +422,7 @@
       "name": "Nova Esports",
       "region": "CN",
       "file": "feeds/team/nova-esports.ics",
-      "matches": 0
+      "matches": 1
     },
     {
       "slug": "nrg",
@@ -527,20 +534,27 @@
       "name": "Trace Esports",
       "region": "CN",
       "file": "feeds/team/trace-esports.ics",
-      "matches": 0
+      "matches": 1
     },
     {
       "slug": "tyloo",
       "name": "TYLOO",
       "region": "CN",
       "file": "feeds/team/tyloo.ics",
-      "matches": 0
+      "matches": 1
     },
     {
       "slug": "varrel",
       "name": "VARREL",
       "region": "PAC",
       "file": "feeds/team/varrel.ics",
+      "matches": 1
+    },
+    {
+      "slug": "weibo-gaming",
+      "name": "Weibo Gaming",
+      "region": "CN",
+      "file": "feeds/team/weibo-gaming.ics",
       "matches": 1
     },
     {
@@ -555,7 +569,7 @@
       "name": "Xi Lai Gaming",
       "region": "CN",
       "file": "feeds/team/xi-lai-gaming.ics",
-      "matches": 0
+      "matches": 1
     },
     {
       "slug": "xipto-esports",
@@ -641,6 +655,16 @@
       "url": "https://www.vlr.gg/800956/varrel-vs-tbd-vct-2027-pacific-kickoff-ur2"
     },
     {
+      "start_utc": "2027-01-14T09:00:00Z",
+      "region": "CN",
+      "team1": "Nova Esports",
+      "team2": "Weibo Gaming",
+      "best_of": 3,
+      "event_name": "VCT 2027: China Kickoff",
+      "status": "Upcoming",
+      "url": "https://www.vlr.gg/805804/nova-esports-vs-weibo-gaming-vct-2027-china-kickoff-ur1"
+    },
+    {
       "start_utc": "2027-01-14T10:00:00Z",
       "region": "PAC",
       "team1": "Paper Rex",
@@ -649,6 +673,16 @@
       "event_name": "VCT 2027: Pacific Kickoff",
       "status": "Upcoming",
       "url": "https://www.vlr.gg/800957/paper-rex-vs-tbd-vct-2027-pacific-kickoff-ur2"
+    },
+    {
+      "start_utc": "2027-01-14T12:00:00Z",
+      "region": "CN",
+      "team1": "Dragon Ranger Gaming",
+      "team2": "A Team",
+      "best_of": 3,
+      "event_name": "VCT 2027: China Kickoff",
+      "status": "Upcoming",
+      "url": "https://www.vlr.gg/805805/dragon-ranger-gaming-vs-a-team-vct-2027-china-kickoff-ur1"
     },
     {
       "start_utc": "2027-01-14T13:00:00Z",
@@ -679,26 +713,6 @@
       "event_name": "VCT 2027: EMEA Kickoff",
       "status": "Upcoming",
       "url": "https://www.vlr.gg/801906/mandatory-vs-galatasaray-esports-vct-2027-emea-kickoff-ur1"
-    },
-    {
-      "start_utc": "2027-01-14T20:00:00Z",
-      "region": "AMER",
-      "team1": "LEVIATÁN",
-      "team2": "MIBR",
-      "best_of": 3,
-      "event_name": "VCT 2027: Americas Kickoff",
-      "status": "Upcoming",
-      "url": "https://www.vlr.gg/801939/leviat-n-vs-mibr-vct-2027-americas-kickoff-ur1"
-    },
-    {
-      "start_utc": "2027-01-14T23:00:00Z",
-      "region": "AMER",
-      "team1": "9z Globant",
-      "team2": "2Game Esports",
-      "best_of": 3,
-      "event_name": "VCT 2027: Americas Kickoff",
-      "status": "Upcoming",
-      "url": "https://www.vlr.gg/801940/9z-globant-vs-2game-esports-vct-2027-americas-kickoff-ur1"
     }
   ],
   "archives": [

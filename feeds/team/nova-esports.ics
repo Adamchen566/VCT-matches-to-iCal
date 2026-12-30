@@ -6,4 +6,22 @@ METHOD:PUBLISH
 X-WR-CALNAME:VCT Nova Esports
 X-PUBLISHED-TTL:PT24H
 X-WR-TIMEZONE:Australia/Sydney
+BEGIN:VEVENT
+SUMMARY:[CN] Nova Esports vs Weibo Gaming (Bo3)
+DTSTART:20270114T090000Z
+DTEND:20270114T110000Z
+DTSTAMP:20261230T105901Z
+UID:vlr-805804@vct-calendar
+SEQUENCE:0
+CATEGORIES:VCT 2027: China Kickoff,CN
+DESCRIPTION:VCT 2027: China Kickoff\n状态：Upcoming\n阶段：Upper
+  Round 1 Main Event\n赛制：Bo3\n比分：TBD\nVLR：https://www.vlr
+ .gg/805804/nova-esports-vs-weibo-gaming-vct-2027-china-kickoff-ur1
+LAST-MODIFIED:20261230T105901Z
+LOCATION:VCT CN
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.vlr.gg/805804/nova-esports-vs-weibo-gaming-vct-2027-china-
+ kickoff-ur1
+END:VEVENT
 END:VCALENDAR

@@ -6,4 +6,22 @@ METHOD:PUBLISH
 X-WR-CALNAME:VCT Xi Lai Gaming
 X-PUBLISHED-TTL:PT24H
 X-WR-TIMEZONE:Australia/Sydney
+BEGIN:VEVENT
+SUMMARY:[CN] Xi Lai Gaming vs TBD (Bo3)
+DTSTART:20270117T120000Z
+DTEND:20270117T140000Z
+DTSTAMP:20261230T105901Z
+UID:vlr-805811@vct-calendar
+SEQUENCE:0
+CATEGORIES:VCT 2027: China Kickoff,CN
+DESCRIPTION:VCT 2027: China Kickoff\n状态：Upcoming\n阶段：Upper
+  Round 2 Main Event\n赛制：Bo3\n比分：TBD\nVLR：https://www.vlr
+ .gg/805811/xi-lai-gaming-vs-tbd-vct-2027-china-kickoff-ur2
+LAST-MODIFIED:20261230T105901Z
+LOCATION:VCT CN
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.vlr.gg/805811/xi-lai-gaming-vs-tbd-vct-2027-china-kickoff-
+ ur2
+END:VEVENT
 END:VCALENDAR

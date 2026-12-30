@@ -6,4 +6,22 @@ METHOD:PUBLISH
 X-WR-CALNAME:VCT A Team
 X-PUBLISHED-TTL:PT24H
 X-WR-TIMEZONE:Australia/Sydney
+BEGIN:VEVENT
+SUMMARY:[CN] Dragon Ranger Gaming vs A Team (Bo3)
+DTSTART:20270114T120000Z
+DTEND:20270114T140000Z
+DTSTAMP:20261230T105901Z
+UID:vlr-805805@vct-calendar
+SEQUENCE:0
+CATEGORIES:VCT 2027: China Kickoff,CN
+DESCRIPTION:VCT 2027: China Kickoff\n状态：Upcoming\n阶段：Upper
+  Round 1 Main Event\n赛制：Bo3\n比分：TBD\nVLR：https://www.vlr
+ .gg/805805/dragon-ranger-gaming-vs-a-team-vct-2027-china-kickoff-ur1
+LAST-MODIFIED:20261230T105901Z
+LOCATION:VCT CN
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.vlr.gg/805805/dragon-ranger-gaming-vs-a-team-vct-2027-chin
+ a-kickoff-ur1
+END:VEVENT
 END:VCALENDAR
